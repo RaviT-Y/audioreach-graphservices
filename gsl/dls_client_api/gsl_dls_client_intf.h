@@ -11,8 +11,8 @@
  * \copyright
  *      Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
  *      SPDX-License-Identifier: BSD-3-Clause
- */
-
+ */ 
+ 
 #ifdef __cplusplus
 extern "C"
 {
@@ -121,7 +121,6 @@ int32_t gsl_dls_client_get_log_buffer(uint32_t log_buffer_index, struct gls_dls_
  *
  * \param[in] buffer_index_list: list of buffers to be stored
  */
-void gsl_dls_client_set_used_buffers(struct gsl_dls_ready_buffer_index_list_t *buffer_index_list);
 
 /**
  * \brief Returns used DLS buffers back to SPF
